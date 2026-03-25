@@ -1,18 +1,25 @@
-# VR-LED
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
+# vr-led
 
-A 3D scene with LED-like spheres that can be toggled to show a bloom effect.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-You can view the live demo at the [GitHub repository](https://github.com/code4fukui/vr-led).
+**Live demo**: https://code4fukui.github.io/vr-led/
 
 ## Features
-- 3D scene with LED-like spheres
-- Ability to toggle the bloom effect on each sphere
-- Customizable bloom parameters
 
-## Usage
-To run the application, simply open the `index.html` file in a web browser.
+- 3d visualization
+
+## Technology Stack
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/vr-led/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
